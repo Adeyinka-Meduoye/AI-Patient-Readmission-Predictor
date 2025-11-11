@@ -17,6 +17,6 @@ It demonstrates **data preprocessing, model development, evaluation, deployment,
 
 ## Setup
 ```bash
-git clone https://github.com/<yourusername>/AI-Patient-Readmission-Predictor.git
+git clone https://github.com/Adeyinka-Meduoye/AI-Patient-Readmission-Predictor
 cd AI-Patient-Readmission-Predictor
 pip install -r requirements.txt
