@@ -1,0 +1,7 @@
+# **2. data/sample_data.csv (Example Snippet)**
+
+| Age | Gender | BMI | Diagnosis | LabResult | DaysInHospital | Readmitted |
+|------|---------|-----|------------|------------|----------------|-------------|
+| 65 | M | 27.5 | Diabetes | 7.2 | 10 | 1 |
+| 43 | F | 24.1 | HeartFailure | 5.6 | 4 | 0 |
+| 72 | M | 30.8 | Pneumonia | 8.1 | 8 | 1 |
